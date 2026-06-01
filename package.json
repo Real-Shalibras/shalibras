@@ -1,0 +1,16 @@
+{
+  "name": "shalibras-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check app.js && node --check api/contact.js"
+  },
+  "dependencies": {
+    "resend": "^4.0.1"
+  },
+  "devDependencies": {
+    "vercel": "^39.2.5"
+  }
+}
